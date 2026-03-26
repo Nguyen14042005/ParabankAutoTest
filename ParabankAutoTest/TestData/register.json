@@ -1,0 +1,28 @@
+﻿{
+  "valid": {
+    "firstName": "Ho",
+    "lastName": "Nguyen",
+    "address": "2555bb",
+    "city": "12554545151",
+    "state": "nnn",
+    "zip": "70000",
+    "phone": "987654321",
+    "ssn": "123456789",
+    "username": "HoNguyen",
+    "password": "123",
+    "confirm": "123"
+  },
+  "invalidConfirm": {
+    "firstName": "",
+    "lastName": "Nguyen",
+    "address": "2555bb",
+    "city": "12554545151",
+    "state": "nnn",
+    "zip": "70000",
+    "phone": "987654321",
+    "ssn": "123456789",
+    "username": "",
+    "password": "123",
+    "confirm": "123"
+  }
+}

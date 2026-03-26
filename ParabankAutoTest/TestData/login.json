@@ -1,0 +1,14 @@
+﻿{
+  "valid": {
+    "username": "HoNguyen",
+    "password": "123"
+  },
+  "wrongPassword": {
+    "username": "HoNguyen",
+    "password": "sai123"
+  },
+  "notExist": {
+    "username": "abc999",
+    "password": "123"
+  }
+}

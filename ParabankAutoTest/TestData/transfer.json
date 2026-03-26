@@ -1,0 +1,14 @@
+﻿{
+  "valid": {
+    "fromAccount": "13344",
+    "toAccount": "13345",
+    "amount": "100"
+  },
+  "zero": {
+    "amount": "0"
+  },
+  "log": {
+    "tk": "HoNguyen",
+      "mk" : "123"
+  }
+}
